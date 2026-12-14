@@ -1,0 +1,20 @@
+{
+  "name": "oxrdflib",
+  "package": "oxrdflib",
+  "version": "1.0.0",
+  "title": "مكتبة oxrdflib للغة APL",
+  "description": "مكتبة oxrdflib للغة APL. كلمات عربية للغة APL تلف حزمة oxrdflib.",
+  "entry": "oxrdflib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oxrdflib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oxrdflib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oxrdflib"
+}
